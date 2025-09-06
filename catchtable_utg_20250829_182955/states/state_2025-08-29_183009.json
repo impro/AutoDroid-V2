@@ -1,0 +1,2750 @@
+{
+  "tag": "2025-08-29_183009",
+  "state_str": "4b50098dbcea907a66ecf8c6347c17b87d01890a109e487790b1654e1956b246",
+  "state_str_content_free": "842bc609413ee4f6b9e455325b189080",
+  "foreground_activity": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity",
+  "activity_stack": [
+    "com.google.android.apps.nexuslauncher/.NexusLauncherActivity"
+  ],
+  "background_services": [
+    "com.google.android.gms/.nearby.presence.service.LifeCycleService",
+    "com.google.android.gms/.play.integrity.api.service.IntegrityApiPersistentService",
+    "com.google.android.apps.messaging/com.google.android.ims.service.JibeService",
+    "com.google.android.networkstack.tethering/com.android.networkstack.tethering.TetheringService",
+    "com.google.android.gms/.nearby.sharing.ReceiveSurfaceService",
+    "com.google.android.googlequicksearchbox/com.google.android.apps.gsa.shared.util.keepalive.StandaloneKeepAlive",
+    "com.android.systemui/.keyguard.KeyguardService",
+    "com.android.bluetooth/.btservice.AdapterService",
+    "com.android.systemui/.ImageWallpaper",
+    "com.google.android.setupwizard/.notification.SetupNotificationService",
+    "com.google.android.gms/.personalsafety.service.SndDetectionService",
+    "com.google.android.gms/.auth.setup.devicesignals.LockScreenService",
+    "com.google.android.gms/.gcm.GcmService",
+    "com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps",
+    "com.google.android.gms/.clearcut.debug.ClearcutDebugDumpService",
+    "com.google.android.apps.messaging/com.google.android.ims.binding.SystemBindingService",
+    "com.google.android.gms/.chimera.PersistentApiService",
+    "com.google.android.gms/.location.geocode.GeocodeService",
+    "com.android.phone/com.android.internal.telephony.CellularNetworkService",
+    "com.google.android.gms/.magictether.service.TetherService",
+    "com.google.android.gms/.chimera.PersistentBoundBrokerService",
+    "com.android.bluetooth/.gatt.GattService",
+    "com.google.android.gms/.chimera.GmsApiService",
+    "com.google.android.gms/.findmydevice.spot.bleadvertising.OfflineBeaconService_Persistent",
+    "com.google.android.googlequicksearchbox/com.google.android.apps.gsa.nowoverlayservice.DrawerOverlayService",
+    "com.android.vending/com.google.android.finsky.crossprofile.ProfileStateService",
+    "com.google.android.gms/.nearby.sharing.SendSurfaceService",
+    "io.github.ylimit.droidbotapp/.DroidBotIME",
+    "com.android.bluetooth/.pbap.BluetoothPbapService",
+    "com.google.android.gms/com.google.android.location.fused.FusedLocationService",
+    "com.google.android.gms/.gcm.nts.SchedulerService",
+    "com.google.android.ext.services/android.ext.services.autofill.InlineSuggestionRenderServiceImpl",
+    "com.google.android.setupwizard/.logging.ScreenOnClock",
+    "com.android.bluetooth/.a2dp.A2dpService",
+    "com.google.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl",
+    "io.github.ylimit.droidbotapp/io.github.privacystreams.accessibility.PSAccessibilityService",
+    "com.google.android.googlequicksearchbox/com.google.android.apps.gsa.nga.engine.viss.NgaService",
+    "com.google.android.gms/.thunderbird.EmergencyPersistentService",
+    "com.google.android.apps.nexuslauncher/com.android.launcher3.notification.NotificationListener",
+    "com.android.systemui/.SystemUIService",
+    "android/.hardware.location.GeofenceHardwareService",
+    "com.android.se/.SecureElementService",
+    "com.google.android.gms/.chimera.GmsIntentOperationService",
+    "com.google.android.gms/.chimera.PersistentDirectBootAwareApiService",
+    "com.android.bluetooth/.hid.HidDeviceService",
+    "com.google.android.gms/.geotimezone.GeoTimeZoneService",
+    "com.google.android.gms/.location.persistent.LocationPersistentService",
+    "com.google.android.gms/.nearby.discovery.service.DiscoveryService",
+    "com.google.android.gms/com.google.android.location.internal.PendingIntentCallbackService",
+    "com.google.android.gms/.auth.GetToken",
+    "com.google.android.gms/.fido.authenticator.service.AuthenticatorService",
+    "com.google.android.gms/com.google.android.location.internal.server.GoogleLocationService",
+    "com.google.android.gms/com.google.android.contextmanager.service.ContextManagerService",
+    "com.google.android.gm/com.google.android.libraries.hub.firebase.FirebaseMessagingServiceImpl",
+    "com.android.systemui/.dump.SystemUIAuxiliaryDumpService",
+    "com.google.android.gms/com.google.android.location.network.NetworkLocationService",
+    "com.android.stk/.StkAppService",
+    "com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService",
+    "com.android.phone/com.android.internal.telephony.dataconnection.CellularDataService",
+    "com.android.server.telecom/.components.TelecomService",
+    "com.google.android.networkstack/com.android.server.NetworkStackService",
+    "com.android.bluetooth/.hfp.HeadsetService",
+    "com.google.android.googlequicksearchbox/com.google.android.voiceinteraction.GsaVoiceInteractionService",
+    "com.android.emulator.multidisplay/.MultiDisplayService",
+    "com.google.android.gms/.crisisalerts.init.CrisisAlertsPersistentService",
+    "com.android.phone/.vvm.RemoteVvmTaskManager",
+    "com.google.android.setupwizard/.predeferred.PreDeferredUpdateService",
+    "com.android.ons/.OpportunisticNetworkService",
+    "com.google.android.gms/.common.stats.GmsCoreStatsService",
+    "com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService",
+    "com.google.android.gms/.dtdi.lifecycle.LifecycleService",
+    "com.android.bluetooth/.map.BluetoothMapService",
+    "com.android.phone/com.android.services.telephony.sip.components.TelephonySipService",
+    "com.google.android.gms/.personalsafety.service.PersonalSafetyService",
+    "com.android.phone/.TelephonyDebugService",
+    "com.android.bluetooth/.hid.HidHostService",
+    "com.android.bluetooth/.opp.BluetoothOppService",
+    "com.android.bluetooth/.pan.PanService",
+    "com.android.bluetooth/.avrcp.AvrcpTargetService",
+    "com.google.android.apps.nexuslauncher/com.android.quickstep.TouchInteractionService",
+    "com.google.android.cellbroadcastservice/com.android.cellbroadcastservice.DefaultCellBroadcastService"
+  ],
+  "width": 1344,
+  "height": 2992,
+  "views": [
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 3,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        1,
+        67,
+        68
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1344,
+          2992
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": -1,
+      "temp_id": 0,
+      "size": "1344*2992",
+      "signature": "[class]android.widget.FrameLayout[resource_id][text][enabled,,]",
+      "view_str": "f3f8f13da53bd83d8c33726a60dc957e",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        2
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1344,
+          2848
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.LinearLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 0,
+      "temp_id": 1,
+      "size": "1344*2848",
+      "signature": "[class]android.widget.LinearLayout[resource_id][text][enabled,,]",
+      "view_str": "c312d829c454853183a88f0bfc42913f",
+      "content_free_signature": "[class]android.widget.LinearLayout[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        3
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          2848
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 1,
+      "temp_id": 2,
+      "size": "1344*2776",
+      "signature": "[class]android.widget.FrameLayout[resource_id][text][enabled,,]",
+      "view_str": "c1a408408a605c67953a39e7348c2761",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        4
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          2848
+        ]
+      ],
+      "resource_id": "kr.co.catchtable.global.catchtable_global:id/action_bar_root",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.LinearLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 2,
+      "temp_id": 3,
+      "size": "1344*2776",
+      "signature": "[class]android.widget.LinearLayout[resource_id]kr.co.catchtable.global.catchtable_global:id/action_bar_root[text][enabled,,]",
+      "view_str": "9a04bd75aa8fa740a45393e6d2862605",
+      "content_free_signature": "[class]android.widget.LinearLayout[resource_id]kr.co.catchtable.global.catchtable_global:id/action_bar_root"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        5
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          2848
+        ]
+      ],
+      "resource_id": "android:id/content",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.FrameLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 3,
+      "temp_id": 4,
+      "size": "1344*2776",
+      "signature": "[class]android.widget.FrameLayout[resource_id]android:id/content[text][enabled,,]",
+      "view_str": "0c926c705be40401840c675084a92baf",
+      "content_free_signature": "[class]android.widget.FrameLayout[resource_id]android:id/content"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        6
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          2848
+        ]
+      ],
+      "resource_id": "kr.co.catchtable.global.catchtable_global:id/mainLayout",
+      "checked": false,
+      "text": null,
+      "class": "android.view.ViewGroup",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 4,
+      "temp_id": 5,
+      "size": "1344*2776",
+      "signature": "[class]android.view.ViewGroup[resource_id]kr.co.catchtable.global.catchtable_global:id/mainLayout[text][enabled,,]",
+      "view_str": "403d698a1ab18075e0d67ec73101032d",
+      "content_free_signature": "[class]android.view.ViewGroup[resource_id]kr.co.catchtable.global.catchtable_global:id/mainLayout"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        7
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          2848
+        ]
+      ],
+      "resource_id": "kr.co.catchtable.global.catchtable_global:id/webViewLayout",
+      "checked": false,
+      "text": null,
+      "class": "android.widget.RelativeLayout",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 5,
+      "temp_id": 6,
+      "size": "1344*2776",
+      "signature": "[class]android.widget.RelativeLayout[resource_id]kr.co.catchtable.global.catchtable_global:id/webViewLayout[text][enabled,,]",
+      "view_str": "f037197d69222d541b9c776cad1126e4",
+      "content_free_signature": "[class]android.widget.RelativeLayout[resource_id]kr.co.catchtable.global.catchtable_global:id/webViewLayout"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        8
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          2848
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.webkit.WebView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 6,
+      "temp_id": 7,
+      "size": "1344*2776",
+      "signature": "[class]android.webkit.WebView[resource_id][text][enabled,,]",
+      "view_str": "d961c9b7e4122ff3b80db4ca7a8d3c1e",
+      "content_free_signature": "[class]android.webkit.WebView[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        9
+      ],
+      "focused": true,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          2850
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "RESERVATION APP FOR KOREAN RESTAURANT | CATCHTABLE",
+      "class": "android.webkit.WebView",
+      "scrollable": true,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 7,
+      "temp_id": 8,
+      "size": "1344*2778",
+      "signature": "[class]android.webkit.WebView[resource_id][text]RESERVATION APP FOR KOREAN RESTAURANT | CATCHTABLE[enabled,,]",
+      "view_str": "3110a9e5045ce8eee60c47f65a3eb5ca",
+      "content_free_signature": "[class]android.webkit.WebView[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        10
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          2850
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 8,
+      "temp_id": 9,
+      "size": "1344*2778",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "f3d37745be63f220226c4de3c7607640",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        11,
+        12
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          2850
+        ]
+      ],
+      "resource_id": "root",
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 9,
+      "temp_id": 10,
+      "size": "1344*2778",
+      "signature": "[class]android.view.View[resource_id]root[text][enabled,,]",
+      "view_str": "1cd741e8a250bebcf388446532d288dd",
+      "content_free_signature": "[class]android.view.View[resource_id]root"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          72
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Notifications alt+T",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 10,
+      "temp_id": 11,
+      "size": "1344*0",
+      "signature": "[class]android.view.View[resource_id][text]Notifications alt+T[enabled,,]",
+      "view_str": "23f3d1025806fe69913381c81211628d",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        13
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          2850
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 10,
+      "temp_id": 12,
+      "size": "1344*2778",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "04c7b3af63e501ce29089cf0268b92f2",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 6,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        14,
+        33,
+        34,
+        38,
+        55,
+        58
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          2850
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 12,
+      "temp_id": 13,
+      "size": "1344*2778",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "077a7cf347bdde1cd8a6cd1ae671a8ab",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 5,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        15,
+        17,
+        18,
+        19,
+        22
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          2850
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 13,
+      "temp_id": 14,
+      "size": "1344*2778",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "ec86e4a3ab387bb05dc7315371ca4a28",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        16
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          -44733,
+          72
+        ],
+        [
+          159702,
+          2850
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 14,
+      "temp_id": 15,
+      "size": "204435*2778",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "ab3773f8adf36ff024b98bd32c4a2136",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          2850
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Map",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 15,
+      "temp_id": 16,
+      "size": "1344*2778",
+      "signature": "[class]android.view.View[resource_id][text]Map[enabled,,]",
+      "view_str": "a52e6b86e76fde98058518885c842331",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          72
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 14,
+      "temp_id": 17,
+      "size": "1344*0",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "5f4d897c1e5e0267a70a726bf6f1e1b3",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1344,
+          72
+        ],
+        [
+          1344,
+          72
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 14,
+      "temp_id": 18,
+      "size": "0*0",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "5f4d897c1e5e0267a70a726bf6f1e1b3",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        20
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          2490
+        ],
+        [
+          255,
+          2577
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 14,
+      "temp_id": 19,
+      "size": "255*87",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "2f201f3bb86e3da63a8bbb47742dff22",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        21
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          24,
+          2490
+        ],
+        [
+          255,
+          2553
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 19,
+      "temp_id": 20,
+      "size": "231*63",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "4f6fb6fe7172d643d9678f7bcda953b8",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "MapTiler logo",
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          12,
+          2490
+        ],
+        [
+          255,
+          2565
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 20,
+      "temp_id": 21,
+      "size": "243*75",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "31c9ca0950febff215271f789b175670",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        23
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          441,
+          2532
+        ],
+        [
+          1344,
+          2562
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 14,
+      "temp_id": 22,
+      "size": "903*30",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "2f201f3bb86e3da63a8bbb47742dff22",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        24
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          441,
+          2532
+        ],
+        [
+          1344,
+          2562
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 22,
+      "temp_id": 23,
+      "size": "903*30",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "4f6fb6fe7172d643d9678f7bcda953b8",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 5,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        25,
+        27,
+        28,
+        30,
+        31
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          456,
+          2532
+        ],
+        [
+          1329,
+          2562
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 23,
+      "temp_id": 24,
+      "size": "873*30",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "f74b42522b3389c5c0c956bf6e3f6034",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "Rendered with MapTiler Engine",
+      "children": [
+        26
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          456,
+          2532
+        ],
+        [
+          819,
+          2562
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 24,
+      "temp_id": 25,
+      "size": "363*30",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "30ae7dd607323de9a296270aef46b45a",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          456,
+          2532
+        ],
+        [
+          819,
+          2562
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Rendered with MapTiler Engine",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 25,
+      "temp_id": 26,
+      "size": "363*30",
+      "signature": "[class]android.widget.TextView[resource_id][text]Rendered with MapTiler Engine[enabled,,]",
+      "view_str": "a0ea504be0262a7ee9127257103205b1",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          816,
+          2532
+        ],
+        [
+          840,
+          2562
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": " | ",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 24,
+      "temp_id": 27,
+      "size": "24*30",
+      "signature": "[class]android.widget.TextView[resource_id][text] | [enabled,,]",
+      "view_str": "2c2cd0b65e9c89f018018cc8e58b1acc",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u00a9 MapTiler",
+      "children": [
+        29
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          837,
+          2532
+        ],
+        [
+          969,
+          2562
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 24,
+      "temp_id": 28,
+      "size": "132*30",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "f0629d69c119aeb4c49091beb80fbc0d",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          837,
+          2532
+        ],
+        [
+          969,
+          2562
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u00a9 MapTiler",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 28,
+      "temp_id": 29,
+      "size": "132*30",
+      "signature": "[class]android.widget.TextView[resource_id][text]\u00a9 MapTiler[enabled,,]",
+      "view_str": "24c9977c95fd2ddca116c081f21e90b7",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          966,
+          2532
+        ],
+        [
+          975,
+          2562
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": " ",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 24,
+      "temp_id": 30,
+      "size": "9*30",
+      "signature": "[class]android.widget.TextView[resource_id][text] [enabled,,]",
+      "view_str": "d008a73d6d76c564c43ed863b91f987d",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": "\u00a9 OpenStreetMap contributors",
+      "children": [
+        32
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          972,
+          2532
+        ],
+        [
+          1329,
+          2562
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 24,
+      "temp_id": 31,
+      "size": "357*30",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "ac3b5e7a9f8558ee4354f4d6de764e1a",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          972,
+          2532
+        ],
+        [
+          1329,
+          2562
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "\u00a9 OpenStreetMap contributors",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 31,
+      "temp_id": 32,
+      "size": "357*30",
+      "signature": "[class]android.widget.TextView[resource_id][text]\u00a9 OpenStreetMap contributors[enabled,,]",
+      "view_str": "686a1a4279cac75b111cefd8e54f9ef4",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          390
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 13,
+      "temp_id": 33,
+      "size": "1344*318",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "72955a9f1411cb600e54387cb8bda4cd",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        35
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          48,
+          96
+        ],
+        [
+          1296,
+          240
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 13,
+      "temp_id": 34,
+      "size": "1248*144",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "7381320dab5d093e0b5eb3ebc45943f8",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        36,
+        37
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          48,
+          96
+        ],
+        [
+          1296,
+          240
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 34,
+      "temp_id": 35,
+      "size": "1248*144",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "2811b77b75999dcbf5e44e431413d270",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          48,
+          96
+        ],
+        [
+          192,
+          240
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 35,
+      "temp_id": 36,
+      "size": "144*144",
+      "signature": "[class]android.widget.Button[resource_id][text][enabled,,]",
+      "view_str": "1873da582be1d8a4fff0eec911fea241",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          204,
+          138
+        ],
+        [
+          354,
+          198
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Search",
+      "class": "android.widget.TextView",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 35,
+      "temp_id": 37,
+      "size": "150*60",
+      "signature": "[class]android.widget.TextView[resource_id][text]Search[enabled,,]",
+      "view_str": "0759db55f02b23f2826b2d59352ee107",
+      "content_free_signature": "[class]android.widget.TextView[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        39
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          240
+        ],
+        [
+          1344,
+          414
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 13,
+      "temp_id": 38,
+      "size": "1344*174",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "7381320dab5d093e0b5eb3ebc45943f8",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 15,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          240
+        ],
+        [
+          1344,
+          414
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": true,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 38,
+      "temp_id": 39,
+      "size": "1344*174",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "9820234212443f6df88835dcdbfc6d8a",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          48,
+          276
+        ],
+        [
+          351,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Grilled Beef",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 40,
+      "size": "303*102",
+      "signature": "[class]android.widget.Button[resource_id][text]Grilled Beef[enabled,,]",
+      "view_str": "27f27ab7ff84aaeb75b44422e4383edd",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          372,
+          276
+        ],
+        [
+          678,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Grilled Pork",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 41,
+      "size": "306*102",
+      "signature": "[class]android.widget.Button[resource_id][text]Grilled Pork[enabled,,]",
+      "view_str": "170e916dd657c8588261ae23ec8397c1",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          699,
+          276
+        ],
+        [
+          969,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Bar & Pub",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 42,
+      "size": "270*102",
+      "signature": "[class]android.widget.Button[resource_id][text]Bar & Pub[enabled,,]",
+      "view_str": "db7414930a3b3d2e3ad5b7febd00694a",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          990,
+          276
+        ],
+        [
+          1170,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Meat",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 43,
+      "size": "180*102",
+      "signature": "[class]android.widget.Button[resource_id][text]Meat[enabled,,]",
+      "view_str": "288cc9099ac454a36b662f3f3603fb54",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1191,
+          276
+        ],
+        [
+          1488,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Fine Dining",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 44,
+      "size": "297*102",
+      "signature": "[class]android.widget.Button[resource_id][text]Fine Dining[enabled,,]",
+      "view_str": "6c8272ae9ff95ae2b9bd73cb49c969cd",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1509,
+          276
+        ],
+        [
+          1752,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Seafood",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 45,
+      "size": "243*102",
+      "signature": "[class]android.widget.Button[resource_id][text]Seafood[enabled,,]",
+      "view_str": "2ad4cd1aa7dccbeda0c9f9a5a5043733",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1773,
+          276
+        ],
+        [
+          1989,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Korean",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 46,
+      "size": "216*102",
+      "signature": "[class]android.widget.Button[resource_id][text]Korean[enabled,,]",
+      "view_str": "cd3cc27052f48b598320de000da509a8",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          2010,
+          276
+        ],
+        [
+          2208,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Italian",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 47,
+      "size": "198*102",
+      "signature": "[class]android.widget.Button[resource_id][text]Italian[enabled,,]",
+      "view_str": "7c725fd05cb3852408e91cd07a2b644c",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          2229,
+          276
+        ],
+        [
+          2499,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Japanese",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 48,
+      "size": "270*102",
+      "signature": "[class]android.widget.Button[resource_id][text]Japanese[enabled,,]",
+      "view_str": "b061b7cc8beec502f1cb3ac95d35c486",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          2520,
+          276
+        ],
+        [
+          2736,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "French",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 49,
+      "size": "216*102",
+      "signature": "[class]android.widget.Button[resource_id][text]French[enabled,,]",
+      "view_str": "d4decc80f9b4ea02fb784dc5836a65c9",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          2757,
+          276
+        ],
+        [
+          2997,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Chinese",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 50,
+      "size": "240*102",
+      "signature": "[class]android.widget.Button[resource_id][text]Chinese[enabled,,]",
+      "view_str": "be3122c993d9a492c247ed2d03f6ecf6",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          3018,
+          276
+        ],
+        [
+          3198,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Wine",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 51,
+      "size": "180*102",
+      "signature": "[class]android.widget.Button[resource_id][text]Wine[enabled,,]",
+      "view_str": "a881847dab1475fdf169fc1d856c3548",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          3219,
+          276
+        ],
+        [
+          3441,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Brunch",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 52,
+      "size": "222*102",
+      "signature": "[class]android.widget.Button[resource_id][text]Brunch[enabled,,]",
+      "view_str": "2f914950256fe4b8c21c6cd5ca0a1c27",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          3462,
+          276
+        ],
+        [
+          3666,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "Vegan",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 53,
+      "size": "204*102",
+      "signature": "[class]android.widget.Button[resource_id][text]Vegan[enabled,,]",
+      "view_str": "e0d7b2feba91417a8c5bf50941393068",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          3687,
+          276
+        ],
+        [
+          3918,
+          378
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "View All",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 39,
+      "temp_id": 54,
+      "size": "231*102",
+      "signature": "[class]android.widget.Button[resource_id][text]View All[enabled,,]",
+      "view_str": "d447a17d898c7285c4d7e24e9523efee",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        56,
+        57
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          1140,
+          2850
+        ],
+        [
+          1284,
+          2850
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 13,
+      "temp_id": 55,
+      "size": "144*0",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "42dab8ee300f891aa0feceac5d808743",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1140,
+          2850
+        ],
+        [
+          1284,
+          2850
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "HOT",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 55,
+      "temp_id": 56,
+      "size": "144*0",
+      "signature": "[class]android.widget.Button[resource_id][text]HOT[enabled,,]",
+      "view_str": "971eb463377cd47f6172ba0257709db8",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          1140,
+          3030
+        ],
+        [
+          1284,
+          2850
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 55,
+      "temp_id": 57,
+      "size": "144*-180",
+      "signature": "[class]android.widget.Button[resource_id][text][enabled,,]",
+      "view_str": "537493ff2c54c67b05457834f10f0ead",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        59,
+        64
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          2850
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 13,
+      "temp_id": 58,
+      "size": "1344*2778",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "d2f4fd7102d1be4e3b709d8ecb714480",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        60
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          216
+        ]
+      ],
+      "resource_id": "header",
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 58,
+      "temp_id": 59,
+      "size": "1344*144",
+      "signature": "[class]android.view.View[resource_id]header[text][enabled,,]",
+      "view_str": "cf660b30ab91aa1d39bf381c2cafd554",
+      "content_free_signature": "[class]android.view.View[resource_id]header"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        61,
+        62
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          216
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 59,
+      "temp_id": 60,
+      "size": "1344*144",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "8b0edec62e18f183f8ac16828b446151",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          45,
+          93
+        ],
+        [
+          141,
+          192
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.widget.Button",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 60,
+      "temp_id": 61,
+      "size": "96*99",
+      "signature": "[class]android.widget.Button[resource_id][text][enabled,,]",
+      "view_str": "b8255679f1087246e3cba28df97cf229",
+      "content_free_signature": "[class]android.widget.Button[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 1,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        63
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          159,
+          84
+        ],
+        [
+          1299,
+          201
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 60,
+      "temp_id": 62,
+      "size": "1140*117",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "25ad93306cbbf14899c841c85443be27",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": true,
+      "clickable": true,
+      "is_password": false,
+      "focusable": true,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": true,
+      "bounds": [
+        [
+          159,
+          84
+        ],
+        [
+          1299,
+          201
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.widget.EditText",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 62,
+      "temp_id": 63,
+      "size": "1140*117",
+      "signature": "[class]android.widget.EditText[resource_id][text][enabled,,]",
+      "view_str": "f3254950768c539eba58eee489bec2a3",
+      "content_free_signature": "[class]android.widget.EditText[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 2,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [
+        65,
+        66
+      ],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          72
+        ],
+        [
+          1344,
+          330
+        ]
+      ],
+      "resource_id": "main",
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 58,
+      "temp_id": 64,
+      "size": "1344*258",
+      "signature": "[class]android.view.View[resource_id]main[text][enabled,,]",
+      "view_str": "95e259430f3821919a27497cbbc510ba",
+      "content_free_signature": "[class]android.view.View[resource_id]main"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": true,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          216
+        ],
+        [
+          1344,
+          240
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 64,
+      "temp_id": 65,
+      "size": "1344*24",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "ea133e93fb29d3f1bbd2a7b764b1df70",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          330
+        ],
+        [
+          1344,
+          330
+        ]
+      ],
+      "resource_id": null,
+      "checked": false,
+      "text": "",
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 64,
+      "temp_id": 66,
+      "size": "1344*0",
+      "signature": "[class]android.view.View[resource_id][text][enabled,,]",
+      "view_str": "ea133e93fb29d3f1bbd2a7b764b1df70",
+      "content_free_signature": "[class]android.view.View[resource_id]"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          0
+        ],
+        [
+          1344,
+          72
+        ]
+      ],
+      "resource_id": "android:id/statusBarBackground",
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 0,
+      "temp_id": 67,
+      "size": "1344*72",
+      "signature": "[class]android.view.View[resource_id]android:id/statusBarBackground[text][enabled,,]",
+      "view_str": "e305aaf9416d4c211b389e57c76a6ce3",
+      "content_free_signature": "[class]android.view.View[resource_id]android:id/statusBarBackground"
+    },
+    {
+      "package": "kr.co.catchtable.global.catchtable_global",
+      "visible": false,
+      "checkable": false,
+      "child_count": 0,
+      "editable": false,
+      "clickable": false,
+      "is_password": false,
+      "focusable": false,
+      "enabled": true,
+      "content_description": null,
+      "children": [],
+      "focused": false,
+      "bounds": [
+        [
+          0,
+          2848
+        ],
+        [
+          1344,
+          2992
+        ]
+      ],
+      "resource_id": "android:id/navigationBarBackground",
+      "checked": false,
+      "text": null,
+      "class": "android.view.View",
+      "scrollable": false,
+      "selected": false,
+      "long_clickable": false,
+      "parent": 0,
+      "temp_id": 68,
+      "size": "1344*144",
+      "signature": "[class]android.view.View[resource_id]android:id/navigationBarBackground[text][enabled,,]",
+      "view_str": "9f3cf89c295ae654c2f22246086844a0",
+      "content_free_signature": "[class]android.view.View[resource_id]android:id/navigationBarBackground"
+    }
+  ]
+}

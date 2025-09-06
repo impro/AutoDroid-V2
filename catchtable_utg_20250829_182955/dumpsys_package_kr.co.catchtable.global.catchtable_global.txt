@@ -1,0 +1,318 @@
+Activity Resolver Table:
+  Schemes:
+      catchtable-global:
+        23631b0 kr.co.catchtable.global.catchtable_global/kr.co.catchtable.global.MainActivity filter 75a57ae
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "catchtable-global"
+          Authority: "kr.co.catchtable.global": -1
+      catchtableadjust-global:
+        23631b0 kr.co.catchtable.global.catchtable_global/kr.co.catchtable.global.MainActivity filter 6f840ba
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "catchtableadjust-global"
+          AutoVerify=true
+      http:
+        23631b0 kr.co.catchtable.global.catchtable_global/kr.co.catchtable.global.MainActivity filter 8c4b8dc
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "http"
+          Scheme: "https"
+          Authority: "catchtableglobal.abr.ge": -1
+          Authority: "catchtableglobal.abr.ge": -1
+          AutoVerify=true
+        23631b0 kr.co.catchtable.global.catchtable_global/kr.co.catchtable.global.MainActivity filter 23dede5
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "http"
+          Scheme: "https"
+          Authority: "catchtableglobal.airbridge.io": -1
+          Authority: "catchtableglobal.airbridge.io": -1
+          AutoVerify=true
+      https:
+        23631b0 kr.co.catchtable.global.catchtable_global/kr.co.catchtable.global.MainActivity filter 8c4b8dc
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "http"
+          Scheme: "https"
+          Authority: "catchtableglobal.abr.ge": -1
+          Authority: "catchtableglobal.abr.ge": -1
+          AutoVerify=true
+        23631b0 kr.co.catchtable.global.catchtable_global/kr.co.catchtable.global.MainActivity filter 23dede5
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "http"
+          Scheme: "https"
+          Authority: "catchtableglobal.airbridge.io": -1
+          Authority: "catchtableglobal.airbridge.io": -1
+          AutoVerify=true
+      genericidp:
+        5486b6b kr.co.catchtable.global.catchtable_global/com.google.firebase.auth.internal.GenericIdpActivity filter 5286c8
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "genericidp"
+          Authority: "firebase.auth": -1
+          Path: "PatternMatcher{LITERAL: /}"
+      recaptcha:
+        ee48361 kr.co.catchtable.global.catchtable_global/com.google.firebase.auth.internal.RecaptchaActivity filter 559ae86
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "recaptcha"
+          Authority: "firebase.auth": -1
+          Path: "PatternMatcher{LITERAL: /}"
+      catchtableglobalapp:
+        23631b0 kr.co.catchtable.global.catchtable_global/kr.co.catchtable.global.MainActivity filter 6c2894f
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "catchtableglobalapp"
+
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        23631b0 kr.co.catchtable.global.catchtable_global/kr.co.catchtable.global.MainActivity filter 256f829
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      com.google.android.c2dm.intent.RECEIVE:
+        c005347 kr.co.catchtable.global.catchtable_global/com.google.firebase.iid.FirebaseInstanceIdReceiver filter 56d4774
+          Action: "com.google.android.c2dm.intent.RECEIVE"
+
+Service Resolver Table:
+  Non-Data Actions:
+      com.google.firebase.MESSAGING_EVENT:
+        304f49d kr.co.catchtable.global.catchtable_global/com.google.firebase.messaging.FirebaseMessagingService filter a122d12
+          Action: "com.google.firebase.MESSAGING_EVENT"
+          mPriority=-500, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+
+Domain verification status:
+  kr.co.catchtable.global.catchtable_global:
+    ID: a32a5f25-9f8b-4147-9b4e-bfdf260a5fb5
+    Signatures: [6E:3D:86:B9:5C:11:8C:F5:76:28:29:83:B2:B1:C8:AF:6B:85:FD:CF:40:25:2F:55:96:DB:B7:A3:1A:7B:A4:04]
+    Domain verification state:
+      catchtableglobal.abr.ge: 1024
+      catchtableglobal.airbridge.io: 1024
+    User all:
+      Verification link handling allowed: true
+      Selection state:
+        Disabled:
+          catchtableglobal.abr.ge
+          catchtableglobal.airbridge.io
+
+Registered ContentProviders:
+  kr.co.catchtable.global.catchtable_global/com.gun0912.tedpermission.provider.TedPermissionProvider:
+    Provider{ea32e62 kr.co.catchtable.global.catchtable_global/com.gun0912.tedpermission.provider.TedPermissionProvider}
+  kr.co.catchtable.global.catchtable_global/co.ab180.airbridge.internal.lifecycle.LifecycleProvider:
+    Provider{568cbf3 kr.co.catchtable.global.catchtable_global/co.ab180.airbridge.internal.lifecycle.LifecycleProvider}
+  kr.co.catchtable.global.catchtable_global/com.squareup.picasso.PicassoProvider:
+    Provider{cb510b0 kr.co.catchtable.global.catchtable_global/com.squareup.picasso.PicassoProvider}
+  kr.co.catchtable.global.catchtable_global/com.google.firebase.provider.FirebaseInitProvider:
+    Provider{c4deb29 kr.co.catchtable.global.catchtable_global/com.google.firebase.provider.FirebaseInitProvider}
+  kr.co.catchtable.global.catchtable_global/androidx.startup.InitializationProvider:
+    Provider{589ceae kr.co.catchtable.global.catchtable_global/androidx.startup.InitializationProvider}
+
+ContentProvider Authorities:
+  [kr.co.catchtable.global.catchtable_global.androidx-startup]:
+    Provider{589ceae kr.co.catchtable.global.catchtable_global/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{13a344f kr.co.catchtable.global.catchtable_global}
+  [kr.co.catchtable.global.catchtable_global.AirbridgeContentProvider]:
+    Provider{568cbf3 kr.co.catchtable.global.catchtable_global/co.ab180.airbridge.internal.lifecycle.LifecycleProvider}
+      applicationInfo=ApplicationInfo{5d287dc kr.co.catchtable.global.catchtable_global}
+  [kr.co.catchtable.global.catchtable_global.com.squareup.picasso]:
+    Provider{cb510b0 kr.co.catchtable.global.catchtable_global/com.squareup.picasso.PicassoProvider}
+      applicationInfo=ApplicationInfo{3110e5 kr.co.catchtable.global.catchtable_global}
+  [kr.co.catchtable.global.catchtable_global.tedpermissionprovider]:
+    Provider{ea32e62 kr.co.catchtable.global.catchtable_global/com.gun0912.tedpermission.provider.TedPermissionProvider}
+      applicationInfo=ApplicationInfo{e2827ba kr.co.catchtable.global.catchtable_global}
+  [kr.co.catchtable.global.catchtable_global.firebaseinitprovider]:
+    Provider{c4deb29 kr.co.catchtable.global.catchtable_global/com.google.firebase.provider.FirebaseInitProvider}
+      applicationInfo=ApplicationInfo{70fc66b kr.co.catchtable.global.catchtable_global}
+
+Key Set Manager:
+  [kr.co.catchtable.global.catchtable_global]
+      Signing KeySets: 56
+
+Packages:
+  Package [kr.co.catchtable.global.catchtable_global] (e5edec8):
+    userId=10169
+    pkg=Package{1ee45c8 kr.co.catchtable.global.catchtable_global}
+    codePath=/data/app/~~Pv4Rs3nmb50iligPhpBulg==/kr.co.catchtable.global.catchtable_global-Rw28_YQxM00NYlkdeAZGpw==
+    resourcePath=/data/app/~~Pv4Rs3nmb50iligPhpBulg==/kr.co.catchtable.global.catchtable_global-Rw28_YQxM00NYlkdeAZGpw==
+    legacyNativeLibraryDir=/data/app/~~Pv4Rs3nmb50iligPhpBulg==/kr.co.catchtable.global.catchtable_global-Rw28_YQxM00NYlkdeAZGpw==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=x86_64
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=119 minSdk=21 targetSdk=34
+    minExtensionVersions=[]
+    versionName=1.0.3.04119
+    usesNonSdkApi=false
+    splits=[base, config.en, config.ko, config.x86_64, config.xxhdpi]
+    apkSigningVersion=3
+    applicationInfo=PackageImpl{1ee45c8 kr.co.catchtable.global.catchtable_global}
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP LARGE_HEAP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    dataDir=/data/user/0/kr.co.catchtable.global.catchtable_global
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2025-08-29 15:51:37
+    firstInstallTime=2025-08-29 08:25:10
+    lastUpdateTime=2025-08-29 15:51:38
+    installerPackageName=com.android.vending
+    signatures=PackageSignatures{559c686 version:3, signatures:[affe47], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP LARGE_HEAP ]
+    requested permissions:
+      android.permission.ACCESS_FINE_LOCATION
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.INTERNET
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.READ_MEDIA_IMAGES
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.READ_EXTERNAL_STORAGE
+      com.google.android.gms.permission.AD_ID
+      android.permission.READ_MEDIA_VISUAL_USER_SELECTED
+      android.permission.POST_NOTIFICATIONS
+      android.permission.WAKE_LOCK
+      com.google.android.c2dm.permission.RECEIVE
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+    install permissions:
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE: granted=true
+      com.google.android.c2dm.permission.RECEIVE: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      com.google.android.gms.permission.AD_ID: granted=true
+      android.permission.WAKE_LOCK: granted=true
+    User 0: ceDataInode=214082 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      lastDisabledCaller: com.android.vending
+      gids=[3003]
+      runtime permissions:
+        android.permission.ACCESS_FINE_LOCATION: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_EXTERNAL_STORAGE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.ACCESS_COARSE_LOCATION: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+
+Queries:
+  system apps queryable: false
+  queries via package name:
+    kr.co.catchtable.global.catchtable_global:
+      com.instagram.android
+  queries via intent:
+    com.google.android.apps.messaging:
+      kr.co.catchtable.global.catchtable_global
+    com.google.android.settings.intelligence:
+      kr.co.catchtable.global.catchtable_global
+    com.wooricard.smartapp:
+      kr.co.catchtable.global.catchtable_global
+    com.kakao.talk:
+      kr.co.catchtable.global.catchtable_global
+    com.instagram.android:
+      kr.co.catchtable.global.catchtable_global
+    jp.naver.line.android:
+      kr.co.catchtable.global.catchtable_global
+    net.daum.android.map:
+      kr.co.catchtable.global.catchtable_global
+  queryable via interaction:
+    User 0:
+      [com.android.location.fused,com.android.keychain,com.android.settings,com.android.emulator.multidisplay,android,com.android.server.telecom,com.android.dynsystem,com.android.inputdevices,com.android.wallpaperbackup,com.android.providers.settings,com.android.localtransport]:
+        kr.co.catchtable.global.catchtable_global
+      [com.google.android.gms,com.google.android.gsf]:
+        kr.co.catchtable.global.catchtable_global
+      com.android.vending:
+        kr.co.catchtable.global.catchtable_global
+      com.google.android.webview:
+        kr.co.catchtable.global.catchtable_global
+      com.google.android.providers.media.module:
+        kr.co.catchtable.global.catchtable_global
+      com.google.android.permissioncontroller:
+        kr.co.catchtable.global.catchtable_global
+      io.github.ylimit.droidbotapp:
+        kr.co.catchtable.global.catchtable_global
+      kr.co.catchtable.global.catchtable_global:
+        [com.android.location.fused,com.android.keychain,com.android.settings,com.android.emulator.multidisplay,android,com.android.server.telecom,com.android.dynsystem,com.android.inputdevices,com.android.wallpaperbackup,com.android.providers.settings,com.android.localtransport]
+        com.google.android.webview
+  queryable via uses-library:
+
+Package Changes:
+  Sequence number=10
+  User 0:
+    seq=1, package=com.google.android.apps.docs
+    seq=2, package=com.google.android.videos
+    seq=6, package=com.google.android.gms
+    seq=7, package=io.github.ylimit.droidbotapp
+    seq=8, package=com.android.vending
+    seq=9, package=kr.co.catchtable.global.catchtable_global
+
+
+Dexopt state:
+  [kr.co.catchtable.global.catchtable_global]
+    path: /data/app/~~Pv4Rs3nmb50iligPhpBulg==/kr.co.catchtable.global.catchtable_global-Rw28_YQxM00NYlkdeAZGpw==/base.apk
+      x86_64: [status=verify] [reason=install]
+
+
+Compiler stats:
+  [kr.co.catchtable.global.catchtable_global]
+     base.apk - 646
+
+APEX session state:
+
+Active APEX packages:
+
+
+Inactive APEX packages:
+
+
+Factory APEX packages:
+
+
+Snapshot statistics
+   Unrecorded-hits: 2564  Cork-level: 0
+   Summary stats               TotBlds     TotUsed     TotCork     BigBlds    ShortLvd     TotTime     MaxTime
+          0:03         now           0           0           0           0           0           0           0
+          1:03        0:03           0           0           0           0           0           0           0
+          2:03        1:03           0           0           0           0           0           0           0
+          3:03        2:03           0           0           0           0           0           0           0
+          4:03        3:03           0           0           0           0           0           0           0
+          5:03        4:03           0           0           0           0           0           0           0
+          6:03        5:03           3       48780           0           0           0           0           0
+          7:03        6:03           0           0           0           0           0           0           0
+          8:03        7:03           0           0           0           0           0           0           0
+          9:03        8:03           0           0           0           0           0           0           0
+      07:43:08         now         225      354811           0           3          22         270          55
+
+   Build times                  <= 1ms      <= 2ms      <= 5ms     <= 10ms     <= 20ms     <= 50ms    <= 100ms     > 100ms
+          0:03         now           0           0           0           0           0           0           0           0
+          1:03        0:03           0           0           0           0           0           0           0           0
+          2:03        1:03           0           0           0           0           0           0           0           0
+          3:03        2:03           0           0           0           0           0           0           0           0
+          4:03        3:03           0           0           0           0           0           0           0           0
+          5:03        4:03           0           0           0           0           0           0           0           0
+          6:03        5:03           3           0           0           0           0           0           0           0
+          7:03        6:03           0           0           0           0           0           0           0           0
+          8:03        7:03           0           0           0           0           0           0           0           0
+          9:03        8:03           0           0           0           0           0           0           0           0
+      07:43:08         now         210           6           5           1           0           1           2           0
+
+   Use counters                   <= 1        <= 2        <= 5       <= 10       <= 20       <= 50      <= 100       > 100
+          0:03         now           0           0           0           0           0           0           0           0
+          1:03        0:03           0           0           0           0           0           0           0           0
+          2:03        1:03           0           0           0           0           0           0           0           0
+          3:03        2:03           0           0           0           0           0           0           0           0
+          4:03        3:03           0           0           0           0           0           0           0           0
+          5:03        4:03           0           0           0           0           0           0           0           0
+          6:03        5:03           0           0           0           0           1           0           1           1
+          7:03        6:03           0           0           0           0           0           0           0           0
+          8:03        7:03           0           0           0           0           0           0           0           0
+          9:03        8:03           0           0           0           0           0           0           0           0
+      07:43:08         now          14           2           5           6          11          31          31         124

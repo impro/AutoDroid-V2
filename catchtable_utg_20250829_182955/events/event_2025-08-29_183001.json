@@ -1,0 +1,12 @@
+{
+  "tag": "2025-08-29_183001",
+  "event": {
+    "event_type": "kill_app",
+    "log_lines": null,
+    "prompt": null,
+    "stop_intent": "am force-stop kr.co.catchtable.global.catchtable_global"
+  },
+  "start_state": "4b50098dbcea907a66ecf8c6347c17b87d01890a109e487790b1654e1956b246",
+  "stop_state": "4b50098dbcea907a66ecf8c6347c17b87d01890a109e487790b1654e1956b246",
+  "event_str": "KillAppEvent()"
+}

@@ -1,0 +1,12 @@
+{
+  "tag": "2025-08-29_183012",
+  "event": {
+    "event_type": "intent",
+    "log_lines": null,
+    "prompt": null,
+    "intent": "am start kr.co.catchtable.global.catchtable_global/kr.co.catchtable.global.MainActivity"
+  },
+  "start_state": "2177a9d5d1a5d000740787a1280f27c4721644b0450e73a2ded1e070ca15ec78",
+  "stop_state": "9b2ba9dc53a7270e73d743ee3edc4b225c224707db6116752f993347fa8eccd6",
+  "event_str": "IntentEvent(intent='am start kr.co.catchtable.global.catchtable_global/kr.co.catchtable.global.MainActivity')"
+}
